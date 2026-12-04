@@ -1,0 +1,21 @@
+GUESTBOOK ASSIGNMENT STATUS
+
+Prepared source:
+Task 1: 01-Dockerfile
+Task 3: 03-index-v1.html (the official starter's original title and h1)
+Task 8: 08-index-v2.html (both title and h1 are Guestbook – v2)
+
+Tasks 2, 4, 5, 6, 7, 9 and 10 require actual IBM Cloud Registry and Kubernetes.
+No successful cloud outputs have been generated or invented.
+
+The supplied mark.skills.network link opens the assignment evaluator, not a
+terminal environment, and currently reports an expired session.
+Open the course's hands-on Guestbook lab using Launch App/Launch Lab.
+
+The source includes run-lab.sh with separate stages that record real outputs:
+build-v1, deploy, hpa, load, update, history, rollback.
+Set MY_NAMESPACE to the assigned lab namespace before running each stage.
+
+For Task 4, an initial HPA may briefly report 0 observed replicas before its
+controller updates status. minReplicas is correctly 1; no output is altered
+to force the transient replica value expected by the assignment.
